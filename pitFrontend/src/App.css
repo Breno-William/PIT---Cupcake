@@ -1,0 +1,137 @@
+.page {
+  align-items: center;
+  justify-content: center;
+  display: grid;
+  margin: 50px;
+}
+
+
+.top {
+  width: 1120px;
+  height: 200px;
+  background: white;
+  border-radius: 20px;
+  align-items: center;
+  padding: 40px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.top h1 {
+  font-weight: 600;
+  font-size: 60px;
+}
+
+.top span {
+  font-family: "Inter";
+  cursor: pointer;
+  height: 50px;
+  width: 100px;
+  padding: 10px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.top span:hover {
+  background-color: pink;
+  transition: 0.3s;
+  font-weight: 600;
+}
+
+
+
+.bottoms {
+  width: 250px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+.bottoms span {
+  font-size: 30px;
+}
+
+.middle {
+  width: 1200px;
+  height: 500px;
+  background: pink;
+  border-radius: 20px;
+  margin-top: 40px;
+  justify-content: space-between;
+  padding: 50px;
+  padding-left: 100px;
+  padding-right: 200px;
+  box-sizing: border-box;
+  display: flex;
+}
+
+.middle img {
+  height: 400px;
+  border-radius: 20px;
+  box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.3);
+}
+
+.middle h1 {
+  text-align: center;
+  font-size: 50px;
+}
+
+.middle button {
+  display: block;
+  margin: 0 auto;
+  width: 300px;
+  height: 80px;
+  background-color: rgb(211, 153, 162);
+  border-radius: 20px;
+  border: none;
+  box-shadow: 10px 10px 20px 8px rgba(0, 0, 0, 0.3);
+  font-size: 30px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+.a {
+  text-decoration: none;
+}
+
+.middle button:hover {
+  background-color: rgb(252, 197, 197);
+  transition: 0.4s;
+  scale: 1.05;
+}
+
+.mainText {
+  width: 400px;
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+
+.bottom {
+  width: 1200px;
+  height: 500px;
+  background: white;
+  border-radius: 20px;
+  margin-top: 40px;
+}
+
+.bottom div {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 100px;
+}
+
+.bottom img {
+  background-color: pink;
+  width: 300px;
+  border-radius: 20px;
+  box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.3);
+}
